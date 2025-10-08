@@ -25,34 +25,29 @@ public class DivisionCrazy {
     public int resolver(){
          for (int i = 0; i <columna1.length; i++) {
             if(columna2[i]>0) {
-                //Después del segundo elemento dividir elemento de la segunda columna entre la primera
                 div[i]=columna1[i]/columna2[i];
             }
          else {
-                // Se marca la fila como inválida asignando un valor muy grande.
+                //Se le asigna el valor maximo para que represente el infinito ya que es una division entre 0
                 div[i] = Double.MAX_VALUE;
             }
         }
 
          
              int indiceMinimo = -1;
-        // Se inicializa el mínimo con el valor más grande posible.
         double cocienteMinimo = Double.MAX_VALUE;
         for (int i = 0; i < div.length; i++) {
-            // Se busca el valor más pequeño que sea menor al mínimo actual.
             if (div[i] < cocienteMinimo) {
                 cocienteMinimo = div[i];
                 indiceMinimo = i;
             }
         }
         
-        // Si después de todo, el mínimo sigue siendo el valor inicial,
-        // significa que no había pivotes válidos.
         if (cocienteMinimo == Double.MAX_VALUE) {
             return -1;
         }
 
-        return indiceMinimo; // Se devuelve el índice correcto (ej. 2 para la primera iteración).
+        return indiceMinimo; 
     }
 
     }

@@ -3,7 +3,6 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package unidad1.proglineal;
-import java.util.Arrays;
 
 /**
  *

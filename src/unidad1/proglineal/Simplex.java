@@ -1,7 +1,15 @@
 package unidad1.proglineal;
 
 import java.text.DecimalFormat;
-
+/*
+*ITESS-TICS 20225 Estructura y Organización de Datos
+*Agosto Dicimebre 2025
+*Docente:Francisco Javier Montecillo Puente
+*Descripción:Numero negativo mas grande
+*Programador: Josué Trinidad Nigoa Nieto
+*Fecha:05/10/2025
+*compile and run
+ */
 public class Simplex {
     private double[][] pl;
 
@@ -10,37 +18,33 @@ public class Simplex {
     }
 
    public void resolver() {
-    int iteracion = 1;
     while (true) {
-        System.out.println("Iteración #" + (iteracion++));
         print();
         System.out.println();
 
-        // CAMBIO 1: Se toma la primera fila como función objetivo
         double[] funcionObjetivo = pl[0];
         numeroOpt opt = new numeroOpt(funcionObjetivo);
         int cPivote = opt.Resolver();
 
         if (cPivote == -1) {
-            System.out.println("Finocidad");
             break;
         }
 
         int Restricciones = pl.length - 1;
-        double[] colPivote = new double[Restricciones];
+        double[] Pivote = new double[Restricciones];
         double[] colSolucion = new double[Restricciones];
 
         for (int i = 0; i < Restricciones; i++) {
-            colPivote[i] = pl[i + 1][cPivote];
+            Pivote[i] = pl[i + 1][cPivote];
             colSolucion[i] = pl[i + 1][pl[0].length - 1];
         }
         
         double[] div = new double[Restricciones];
-        DivisionCrazy dc = new DivisionCrazy(colSolucion, colPivote, div);
+        DivisionCrazy dc = new DivisionCrazy(colSolucion, Pivote, div);
         int filaPivoteRelativa = dc.resolver();
 
         if (filaPivoteRelativa == -1) {
-            System.out.println("Se acabo chavos");
+            System.out.println("Ya no hay numeros negativos");
             return;
         }
         int filaPivote = filaPivoteRelativa + 1;

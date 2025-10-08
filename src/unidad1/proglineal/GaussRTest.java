@@ -5,9 +5,7 @@ import java.text.DecimalFormat;
 public class GaussRTest {
 
     public static void main(String[] args) {
-        System.out.println("--- Prueba para GaussR ---");
 
-        // Datos de entrada del ejemplo del manual
         int R_pivote = 3;
         int C_pivote = 1;
 
@@ -18,24 +16,16 @@ public class GaussRTest {
             { 0.0,   2.0,   1.5,   0.5, 0.0, 0.0, 1.0, 0.0,    8.0 },
             { 0.0,   0.0,   1.0,   0.0, 0.0, 0.0, 0.0, 1.0,    5.0 }
         };
-
-        System.out.println("\n--- Matriz de Entrada ---");
         printMatrix(matrizEntrada);
 
-        // 1. Crear la instancia de GaussR
         GaussR gauss = new GaussR(R_pivote, C_pivote, matrizEntrada);
-
-        // 2. Ejecutar el método de pivoteo
         gauss.pivote();
-        
-        // 3. Imprimir el resultado
-        System.out.println("\n--- Matriz de Salida (después del pivoteo) ---");
+        System.out.println();
         printMatrix(matrizEntrada);
+        gauss.print();
     }
 
-    /**
-     * Método auxiliar para imprimir la matriz de forma ordenada.
-     */
+
     public static void printMatrix(double[][] matrix) {
         DecimalFormat df = new DecimalFormat("0.0000");
         for (double[] row : matrix) {

@@ -4,12 +4,10 @@ package unidad1.proglineal;
 *ITESS-TICS 20225 Estructura y Organización de Datos
 *Agosto Dicimebre 2025
 *Docente:Francisco Javier Montecillo Puente
-*Descripción:Prueba del coeciente y reglon pivote
+*Descripción:Proceso de pivoteo
 *Programador: Josué Trinidad Nigoa Nieto
 *Fecha:05/10/2025
 *compile and run
-*javac arreglos02_ContainsDuplicate.java
-*java Arreglos02_ContainsDuplicate.java
  */
 public class GaussR {
     private int r;
