@@ -1,13 +1,18 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package unidad1.proglineal;
+
 import java.util.Arrays;
 
-/**
- *
- * @author josue
+/*
+*ITESS-TICS 20225 Estructura y Organización de Datos
+*Agosto Dicimebre 2025
+*Docente:Francisco Javier Montecillo Puente
+*Descripción:Clase de testeo de divisionCrazy
+*Programadores:
+*Josué Trinidad Nigoa Nieto
+*Ana Karen González Huijón
+*Carmen Elizabeth García Romero
+*Fecha:08/10/2025
+*compile and run
  */
 public class DivisionCrazyTest {
 
@@ -20,11 +25,10 @@ public class DivisionCrazyTest {
         System.out.println("Pivote:   " + Arrays.toString(pivote));
 
         DivisionCrazy dc = new DivisionCrazy(columna, pivote, div);
-        
+
         int fila = dc.resolver();
         System.out.println("Cocientes calculados: " + Arrays.toString(div));
         System.out.println("Salida obtenida: " + fila);
-        
-       
+
     }
 }

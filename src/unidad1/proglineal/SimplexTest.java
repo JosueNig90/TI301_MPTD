@@ -1,12 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-package unidad1.proglineal;
 
-/**
- *
- * @author josue
+package unidad1.proglineal;
+/*
+*ITESS-TICS 20225 Estructura y Organización de Datos
+*Agosto Dicimebre 2025
+*Docente:Francisco Javier Montecillo Puente
+*Descripción:Clase de testeo de la clase simplex
+*Programadores:
+*Josué Trinidad Nigoa Nieto
+*Ana Karen González Huijón
+*Carmen Elizabeth García Romero
+*Fecha:08/10/2025
+*compile and run
  */
 public class SimplexTest {
      public static void main(String[] args) {

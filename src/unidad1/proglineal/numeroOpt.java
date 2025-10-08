@@ -5,11 +5,12 @@ package unidad1.proglineal;
 *Agosto Dicimebre 2025
 *Docente:Francisco Javier Montecillo Puente
 *Descripción:Numero negativo mas grande
-*Programador: Josué Trinidad Nigoa Nieto
-*Fecha:05/10/2025
+*Programadores:
+*Josué Trinidad Nigoa Nieto
+*Ana Karen González Huijón
+*Carmen Elizabeth García Romero
+*Fecha:08/10/2025
 *compile and run
-*javac arreglos02_ContainsDuplicate.java
-*java Arreglos02_ContainsDuplicate.java
  */
 public class numeroOpt {
 
